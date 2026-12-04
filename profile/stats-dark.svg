@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Hasakev&#39;s Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 2329, Total PRs: 81, Total PRs Merged: 67, Merged PRs Percentage: 82.72, Total PRs Reviewed: 6, Total Issues: 52, PRs Commented: 40, PRs Reviewed: 32, Issues Commented: 3, Contributed to (last year): 25</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  : 2332, Total PRs: 81, Total PRs Merged: 67, Merged PRs Percentage: 82.72, Total PRs Reviewed: 6, Total Issues: 52, PRs Commented: 41, PRs Reviewed: 32, Issues Commented: 3, Contributed to (last year): 25</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 127.6053718770811;
+        stroke-dashoffset: 127.58805438497197;
       }
     }
   
@@ -245,7 +245,7 @@
         x="204.01"
         y="12.5"
         data-testid="prs_commented"
-      >40</text></a>
+      >41</text></a>
     </g>
   </g><g transform="translate(0, 200)">
     <g class="stagger" style="animation-delay: 1650ms" transform="translate(25, 0)"><a href="https://github.com/search?q=reviewed-by%3AHasakev+-author%3AHasakev&amp;type=pullrequests">
